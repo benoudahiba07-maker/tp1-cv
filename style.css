@@ -3,12 +3,12 @@
 }
 :root {
   --couleur-principale: #1b3a6b;
-  --couleur-accent: #2f6fd0;
+    --couleur-accent: #0a74b8;
   --couleur-texte: #222222;
   --couleur-fond: #f4f6fa;
   --couleur-carte: #ffffff;
   --couleur-clair: #ffffff;
-  --couleur-etiquette: #dce6f7;
+  --couleur-etiquette: #cfeaf9;
 
   --espace-petit: 0.5rem;
   --espace-moyen: 1rem;
